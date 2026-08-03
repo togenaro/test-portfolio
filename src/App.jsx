@@ -104,13 +104,23 @@ function App() {
     };
   }, []);
 
+  // Smooth scroll handler without modifying URL bar hash
+  const scrollToSection = (e, sectionId) => {
+    if (e) e.preventDefault();
+    setMenuOpen(false);
+    const targetEl = document.getElementById(sectionId);
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const navLinks = [
-    { name: 'Inicio', href: '#inicio' },
-    { name: 'Sobre Mí', href: '#sobre-mi' },
-    { name: 'Habilidades', href: '#habilidades' },
-    { name: 'Proyectos', href: '#proyectos' },
-    { name: 'Formación', href: '#formacion' },
-    { name: 'Contacto', href: '#contacto' },
+    { name: 'Inicio', id: 'inicio' },
+    { name: 'Sobre Mí', id: 'sobre-mi' },
+    { name: 'Habilidades', id: 'habilidades' },
+    { name: 'Proyectos', id: 'proyectos' },
+    { name: 'Formación', id: 'formacion' },
+    { name: 'Contacto', id: 'contacto' },
   ];
 
   return (
@@ -118,7 +128,11 @@ function App() {
       {/* Header/Navbar */}
       <nav className="navbar">
         <div className="container nav-container">
-          <a href="#inicio" className="logo">
+          <a
+            href="/"
+            className="logo"
+            onClick={(e) => scrollToSection(e, 'inicio')}
+          >
             <span>to</span>genaro
           </a>
 
@@ -127,13 +141,12 @@ function App() {
             <ul className={`nav-menu ${menuOpen ? 'open' : ''}`}>
               {navLinks.map((link, idx) => (
                 <li key={idx}>
-                  <a
-                    href={link.href}
-                    className={`nav-link ${activeSection === link.href.substring(1) ? 'active' : ''}`}
-                    onClick={() => setMenuOpen(false)}
+                  <button
+                    className={`nav-link ${activeSection === link.id ? 'active' : ''}`}
+                    onClick={(e) => scrollToSection(e, link.id)}
                   >
                     {link.name}
-                  </a>
+                  </button>
                 </li>
               ))}
             </ul>

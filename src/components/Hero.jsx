@@ -31,6 +31,14 @@ export default function Hero() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const scrollToSection = (e, sectionId) => {
+    if (e) e.preventDefault();
+    const targetEl = document.getElementById(sectionId);
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const translateLeft = -scrollY * 0.55;
   const translateRight = scrollY * 0.55;
 
@@ -71,9 +79,9 @@ export default function Hero() {
             </p>
 
             <div className="hero-buttons">
-              <a href="#proyectos" className="btn btn-primary">
+              <button className="btn btn-primary" onClick={(e) => scrollToSection(e, 'proyectos')}>
                 Ver Proyectos <ArrowRight size={16} />
-              </a>
+              </button>
               <a href="../resume.html" target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
                 Ver CV Completo <FileText size={16} />
               </a>
@@ -105,10 +113,10 @@ export default function Hero() {
           </div>
         </div>
       </div>
-      <a href="#proyectos" className="scroll-indicator" aria-label="Deslizar hacia abajo">
+      <button className="scroll-indicator" onClick={(e) => scrollToSection(e, 'sobre-mi')} aria-label="Deslizar hacia abajo">
         <span className="scroll-arrow"></span>
         <span className="scroll-arrow"></span>
-      </a>
+      </button>
     </section>
   );
 }
