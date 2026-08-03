@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Genaro Toledo | Portfolio &amp; Software Developer</title>
+    <meta name="description" content="Portfolio profesional de Genaro Toledo, Desarrollador de Software especializado en .NET y React. Técnico en Informática y estudiante de Ingeniería en Sistemas de Información.">
+    
+    <!-- Google Fonts: Montserrat & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Outfit:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style type="text/css" data-vite-dev-id="/media/togenaro/SYSTEM/Users/Genaro/Documents/Etc/portfolio/src/index.css">/* Premium Glassmorphic Square Design System */
+
+:root {
+  /* Fonts */
+  --font-heading: 'Outfit', 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  /* Colors Light Mode (Soft, professional indigo & slate) */
+  --accent-primary: #4f46e5; /* Professional Indigo */
+  --accent-primary-rgb: 79, 70, 229;
+  --bg-primary: #f3f4f6; /* Soft light gray */
+  --bg-secondary: rgba(255, 255, 255, 0.7); /* Translucent card background */
+  --bg-sidebar: #e5e7eb;
+  --text-primary: #0f172a; /* Deep slate */
+  --text-secondary: #475569; /* Slate gray */
+  --text-light: #64748b;
+  --border-color: rgba(79, 70, 229, 0.12); /* Soft indigo border */
+  --card-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 12px -2px rgba(0, 0, 0, 0.03);
+  --header-blur-bg: rgba(243, 244, 246, 0.85);
+  
+  --transition-speed: 0.3s;
+  --transition-bezier: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dark Mode Variables (Premium deep space & translucent indigo) */
+[data-theme="dark"] {
+  --accent-primary: #6366f1; /* Vibrant Indigo */
+  --accent-primary-rgb: 99, 102, 241;
+  --bg-primary: #080b13; /* Deep space navy */
+  --bg-secondary: rgba(16, 22, 38, 0.65); /* Translucent dark glass */
+  --bg-sidebar: #111827;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-light: #94a3b8;
+  --border-color: rgba(99, 102, 241, 0.15); /* Soft glowing border */
+  --card-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5), 0 0 25px -5px rgba(99, 102, 241, 0.08);
+  --header-blur-bg: rgba(8, 11, 19, 0.85);
+}
+
+/* Reset and Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  border-radius: 0 !important; /* Force square geometry */
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  transition: background-color var(--transition-speed) var(--transition-bezier),
+              color var(--transition-speed) var(--transition-bezier);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background-attachment: fixed;
+  /* Premium radial background glow */
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(var(--accent-primary-rgb), 0.03) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(var(--accent-primary-rgb), 0.03) 0%, transparent 40%);
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(var(--accent-primary-rgb), 0.2);
+  color: var(--text-primary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-sidebar);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+}
+
+/* Button & Interactive styles */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--transition-speed) var(--transition-bezier);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all var(--transition-speed) var(--transition-bezier);
+  border: 1px solid var(--border-color);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background-color: transparent;
+}
+
+.btn-primary {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+  border-color: var(--accent-primary);
+}
+
+.btn-primary:hover {
+  background-color: transparent;
+  color: var(--text-primary);
+  border-color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -10px rgba(var(--accent-primary-rgb), 0.3);
+}
+
+.btn-secondary {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -10px rgba(var(--accent-primary-rgb), 0.3);
+}
+
+/* Header / Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  background-color: var(--header-blur-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+  transition: border-color var(--transition-speed) var(--transition-bezier),
+              background-color var(--transition-speed) var(--transition-bezier);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: lowercase;
+  color: var(--text-primary);
+}
+
+.logo span {
+  color: var(--accent-primary);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 0;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--text-primary);
+}
+
+.nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-primary);
+  transition: width var(--transition-speed) var(--transition-bezier);
+  margin-top: 2px;
+}
+
+.nav-link:hover::after, .nav-link.active::after {
+  width: 100%;
+}
+
+.theme-toggle-btn {
+  background: none;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all var(--transition-speed) var(--transition-bezier);
+}
+
+.theme-toggle-btn:hover {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+  border-color: var(--accent-primary);
+}
+
+.section {
+  padding: 120px 0 100px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.section.section-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section-header {
+  text-align: left;
+  margin-bottom: 60px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.section-header::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  background-color: var(--accent-primary);
+}
+
+.section-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.section-main-title {
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.section-header-animated {
+  text-align: left;
+  margin-bottom: 60px;
+  position: relative;
+  padding-left: 20px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.section-header-animated::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  background-color: var(--accent-primary);
+}
+
+.section-main-title-animated {
+  display: flex;
+  flex-direction: column;
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -1.5px;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+
+.section-main-title-animated .line-1 {
+  display: block;
+  white-space: nowrap;
+  color: var(--text-primary);
+}
+
+.section-main-title-animated .line-2 {
+  display: block;
+  white-space: nowrap;
+  color: var(--accent-primary);
+  margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .section-main-title-animated {
+    font-size: 2rem;
+  }
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 100px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-tag {
+  align-self: flex-start;
+  background-color: rgba(var(--accent-primary-rgb), 0.08);
+  border: 1px solid var(--border-color);
+  color: var(--accent-primary);
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.hero-name-seyi {
+  display: flex;
+  flex-direction: column;
+  font-size: 4.5rem;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  margin-top: 16px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hero-name-seyi .line-1 {
+  display: block;
+  white-space: nowrap;
+  will-change: transform;
+  transition: transform 0.1s ease-out;
+}
+
+.hero-name-seyi .line-2 {
+  display: block;
+  white-space: nowrap;
+  color: var(--accent-primary);
+  margin-top: 6px;
+  will-change: transform;
+  transition: transform 0.1s ease-out;
+}
+
+.hero-subtitle-credentials {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+  margin-top: 16px;
+  margin-bottom: 24px;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.hero-about-wrapper-seyi {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 16px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 24px;
+}
+
+.hero-about-lbl {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-primary);
+  opacity: 0.8;
+}
+
+.hero-about-body-seyi {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-about-txt {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  text-align: left;
+}
+
+.hero-about-txt strong {
+  color: var(--text-primary);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.hero-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  width: 290px;
+  height: 290px;
+  cursor: pointer;
+  transition: transform var(--transition-speed) var(--transition-bezier);
+}
+
+/* Resplandor radial de fondo */
+.hero-image-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(circle, rgba(var(--accent-primary-rgb), 0.2) 0%, transparent 70%);
+  z-index: -1;
+  opacity: 0.7;
+  transition: opacity var(--transition-speed) var(--transition-bezier), transform var(--transition-speed) var(--transition-bezier);
+  pointer-events: none;
+}
+
+/* Marco desfasado trasero */
+.hero-image-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: -15px;
+  bottom: -15px;
+  border: 2px solid var(--accent-primary);
+  z-index: -2;
+  transition: transform var(--transition-speed) var(--transition-bezier);
+  pointer-events: none;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+  filter: grayscale(15%) contrast(1.05) brightness(0.95);
+  transition: transform var(--transition-speed) var(--transition-bezier), filter var(--transition-speed) var(--transition-bezier);
+}
+
+.hero-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(var(--accent-primary-rgb), 0.1) 0%, transparent 100%);
+  mix-blend-mode: overlay;
+  z-index: 2;
+  transition: opacity var(--transition-speed) var(--transition-bezier);
+  pointer-events: none;
+}
+
+/* Cuadrícula de puntos técnicos */
+.hero-image-grid-bg {
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  width: 140px;
+  height: 140px;
+  background-image: radial-gradient(var(--accent-primary) 1.5px, transparent 1.5px);
+  background-size: 14px 14px;
+  z-index: -3;
+  opacity: 0.25;
+  pointer-events: none;
+  transition: transform var(--transition-speed) var(--transition-bezier);
+}
+
+/* Esquinas técnicas */
+.corner-mark {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: var(--accent-primary);
+  border-style: solid;
+  z-index: 10;
+  pointer-events: none;
+  transition: transform var(--transition-speed) var(--transition-bezier), border-color var(--transition-speed) var(--transition-bezier);
+}
+
+.corner-mark.top-left {
+  top: -6px;
+  left: -6px;
+  border-width: 2px 0 0 2px;
+}
+
+.corner-mark.top-right {
+  top: -6px;
+  right: -6px;
+  border-width: 2px 2px 0 0;
+}
+
+.corner-mark.bottom-left {
+  bottom: -6px;
+  left: -6px;
+  border-width: 0 0 2px 2px;
+}
+
+.corner-mark.bottom-right {
+  bottom: -6px;
+  right: -6px;
+  border-width: 0 2px 2px 0;
+}
+
+/* Efectos en Hover */
+.hero-image-wrapper:hover {
+  transform: translate(-6px, -6px);
+}
+
+.hero-image-wrapper:hover::before {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.hero-image-wrapper:hover::after {
+  transform: translate(12px, 12px);
+}
+
+.hero-image-wrapper:hover .hero-img {
+  filter: grayscale(0%) contrast(1) brightness(1);
+}
+
+.hero-image-wrapper:hover .hero-img-overlay {
+  opacity: 0;
+}
+
+.hero-image-wrapper:hover .hero-image-grid-bg {
+  transform: translate(-3px, -3px);
+}
+
+.hero-image-wrapper:hover .corner-mark.top-left {
+  transform: translate(-4px, -4px);
+}
+
+.hero-image-wrapper:hover .corner-mark.top-right {
+  transform: translate(4px, -4px);
+}
+
+.hero-image-wrapper:hover .corner-mark.bottom-left {
+  transform: translate(-4px, 4px);
+}
+
+.hero-image-wrapper:hover .corner-mark.bottom-right {
+  transform: translate(4px, 4px);
+}
+
+/* About Section */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.about-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.about-card {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  transition: all var(--transition-speed) var(--transition-bezier);
+  box-shadow: var(--card-shadow);
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+  box-shadow: 0 15px 30px -10px rgba(var(--accent-primary-rgb), 0.15);
+}
+
+.about-card-val {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--accent-primary);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.about-card-lbl {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Skills Section */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.skills-card {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  box-shadow: var(--card-shadow);
+  transition: border-color var(--transition-speed) var(--transition-bezier);
+}
+
+.skills-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.skills-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.skills-card-icon {
+  color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+}
+
+.skills-card-title {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.skill-bullet {
+  width: 5px;
+  height: 5px;
+  background-color: var(--accent-primary);
+}
+
+/* Projects Section */
+.projects-filter {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: 10px 24px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all var(--transition-speed) var(--transition-bezier);
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.project-card {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-speed) var(--transition-bezier);
+  box-shadow: var(--card-shadow);
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+  box-shadow: 0 20px 40px -15px rgba(var(--accent-primary-rgb), 0.15);
+}
+
+.project-card-image {
+  height: 180px;
+  background-color: rgba(var(--accent-primary-rgb), 0.03);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-card-image {
+  position: relative;
+  height: 200px;
+  background: linear-gradient(135deg, rgba(var(--accent-primary-rgb), 0.04) 0%, rgba(var(--accent-primary-rgb), 0.1) 100%);
+  border-bottom: 1px solid var(--border-color);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background var(--transition-speed) var(--transition-bezier);
+  cursor: pointer;
+}
+
+.project-card:hover .project-card-image {
+  background: linear-gradient(135deg, rgba(var(--accent-primary-rgb), 0.08) 0%, rgba(var(--accent-primary-rgb), 0.18) 100%);
+}
+
+.window-dots {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  display: flex;
+  gap: 6px;
+  z-index: 5;
+}
+
+.window-dots .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50% !important;
+}
+
+.window-dots .dot-red { background-color: #ef4444; opacity: 0.6; }
+.window-dots .dot-yellow { background-color: #eab308; opacity: 0.6; }
+.window-dots .dot-green { background-color: #22c55e; opacity: 0.6; }
+
+.project-display-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 82%;
+  height: 72%;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  margin-top: 12px;
+  transition: all var(--transition-speed) var(--transition-bezier);
+  overflow: hidden;
+}
+
+.project-card:hover .project-display-inner {
+  transform: scale(1.03) translateY(-2px);
+  border-color: var(--accent-primary);
+  box-shadow: 0 10px 25px -10px rgba(var(--accent-primary-rgb), 0.2);
+}
+
+.display-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(var(--accent-primary-rgb), 0.12) 0%, transparent 65%);
+  opacity: 0.5;
+  transition: opacity var(--transition-speed) var(--transition-bezier);
+  pointer-events: none;
+}
+
+.project-card:hover .display-glow {
+  opacity: 1;
+}
+
+.display-grid-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(var(--border-color) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--border-color) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.project-display-icon {
+  z-index: 2;
+  color: var(--accent-primary);
+  margin-bottom: 10px;
+  transition: transform var(--transition-speed) var(--transition-bezier);
+}
+
+.project-card:hover .project-display-icon {
+  transform: scale(1.15) rotate(3deg);
+}
+
+.project-display-type {
+  z-index: 2;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-secondary);
+  transition: color var(--transition-speed) var(--transition-bezier);
+}
+
+.project-card:hover .project-display-type {
+  color: var(--text-primary);
+}
+
+.project-card-content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1;
+}
+
+.project-card-title {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.project-card-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.project-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-card-tag {
+  background-color: rgba(var(--accent-primary-rgb), 0.05);
+  border: 1px solid var(--border-color);
+  color: var(--accent-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all var(--transition-speed);
+}
+
+.project-card:hover .project-card-tag {
+  background-color: rgba(var(--accent-primary-rgb), 0.08);
+  border-color: rgba(var(--accent-primary-rgb), 0.3);
+}
+
+.project-card-actions {
+  display: flex;
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-link:hover {
+  color: var(--accent-primary);
+}
+
+/* Premium Project Modal Overlay */
+.project-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(8, 11, 19, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.project-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6), 0 0 50px -10px rgba(var(--accent-primary-rgb), 0.15);
+  padding: 40px;
+  overflow-y: auto;
+  animation: scaleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.project-modal-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color var(--transition-speed);
+}
+
+.project-modal-close:hover {
+  color: var(--accent-primary);
+}
+
+.project-modal-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.project-modal-title {
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+.project-modal-type {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  letter-spacing: 2px;
+}
+
+.project-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.project-modal-section h4 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 12px;
+}
+
+.project-modal-section h4::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 2px;
+  bottom: 2px;
+  width: 3px;
+  background-color: var(--accent-primary);
+}
+
+.project-modal-section p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.project-modal-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-modal-features li {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.project-modal-features .skill-bullet {
+  margin-top: 7px;
+  flex-shrink: 0;
+}
+
+.project-modal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.btn-no-code {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-light);
+  border: 1px dashed var(--border-color);
+  padding: 10px 16px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Timeline Custom Trace Line and Pulsing Marker */
+.timeline-container {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 40px;
+}
+
+.timeline-track-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, var(--border-color) 0%, rgba(var(--accent-primary-rgb), 0.3) 50%, var(--border-color) 100%);
+  z-index: 1;
+}
+
+.timeline-card {
+  position: relative;
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: var(--card-shadow);
+  transition: all var(--transition-speed) var(--transition-bezier);
+  z-index: 2;
+}
+
+.timeline-card:hover {
+  transform: translateX(6px);
+  border-color: var(--accent-primary);
+  box-shadow: 0 15px 30px -10px rgba(var(--accent-primary-rgb), 0.15);
+}
+
+.timeline-card:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot-marker {
+  position: absolute;
+  left: -50px;
+  top: 38px;
+  width: 20px;
+  height: 20px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-speed) var(--transition-bezier);
+}
+
+.timeline-card:hover .timeline-dot-marker {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 12px rgba(var(--accent-primary-rgb), 0.3);
+}
+
+.dot-pulse {
+  width: 6px;
+  height: 6px;
+  background-color: var(--accent-primary);
+  border-radius: 50% !important;
+  transition: all var(--transition-speed);
+}
+
+.timeline-card:hover .dot-pulse {
+  transform: scale(1.3);
+  box-shadow: 0 0 10px var(--accent-primary);
+}
+
+.timeline-date {
+  display: inline-block;
+  background-color: rgba(var(--accent-primary-rgb), 0.08);
+  border: 1px solid var(--border-color);
+  color: var(--accent-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.timeline-card-title {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.timeline-institution {
+  font-size: 0.9rem;
+  color: var(--accent-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Skills Tag Cloud & Badge Style */
+.skills-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(var(--accent-primary-rgb), 0.03);
+  border: 1px solid var(--border-color);
+  padding: 8px 16px;
+  transition: all var(--transition-speed) var(--transition-bezier);
+  cursor: default;
+}
+
+.skill-badge:hover {
+  background-color: rgba(var(--accent-primary-rgb), 0.08);
+  border-color: var(--accent-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -8px rgba(var(--accent-primary-rgb), 0.25);
+}
+
+.skill-badge-dot {
+  width: 5px;
+  height: 5px;
+  background-color: var(--accent-primary);
+  transition: transform var(--transition-speed);
+}
+
+.skill-badge:hover .skill-badge-dot {
+  transform: scale(1.5);
+  background-color: var(--accent-primary);
+  box-shadow: 0 0 8px var(--accent-primary);
+}
+
+.skill-badge-text {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: color var(--transition-speed);
+}
+
+.skill-badge:hover .skill-badge-text {
+  color: var(--text-primary);
+}
+
+/* Contact Section Styles */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+}
+
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-info-card {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: var(--card-shadow);
+}
+
+.contact-info-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--border-color);
+  color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: rgba(var(--accent-primary-rgb), 0.05);
+}
+
+.contact-info-title {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.contact-info-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.contact-form-container {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  box-shadow: var(--card-shadow);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.form-input, .form-textarea {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  transition: all var(--transition-speed) var(--transition-bezier);
+  width: 100%;
+}
+
+.form-input:focus, .form-textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-input-focus-line {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-primary);
+  transition: width var(--transition-speed) var(--transition-bezier), left var(--transition-speed) var(--transition-bezier);
+  pointer-events: none;
+}
+
+.form-input:focus ~ .form-input-focus-line,
+.form-textarea:focus ~ .form-input-focus-line {
+  width: 100%;
+  left: 0;
+}
+
+.submit-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.submit-btn.loading {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+.form-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-status.success {
+  background-color: rgba(34, 197, 94, 0.08);
+  color: #22c55e;
+  border: 1px solid #22c55e;
+}
+
+.form-status.error {
+  background-color: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+  border: 1px solid #ef4444;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border-color);
+  padding: 48px 0;
+  text-align: center;
+  transition: border-color var(--transition-speed) var(--transition-bezier),
+              background-color var(--transition-speed) var(--transition-bezier);
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social-link {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+  transition: all var(--transition-speed) var(--transition-bezier);
+}
+
+.footer-social-link:hover {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.footer-text {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Menu Toggle Button Style */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 8px;
+  background-color: var(--bg-secondary);
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile responsive styles */
+@media (max-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-right {
+    gap: 10px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-content {
+    align-items: center;
+  }
+
+  .hero-name-seyi {
+    font-size: 2.8rem;
+  }
+  .hero-subtitle-credentials {
+    font-size: 0.95rem;
+    text-align: center;
+    margin-top: 12px;
+    margin-bottom: 20px;
+  }
+  .hero-about-wrapper-seyi {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .hero-about-txt {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image-wrapper {
+    width: 250px;
+    height: 250px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .form-group-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><nav class="navbar"><div class="container nav-container"><a href="#inicio" class="logo">togenaro</a><div class="nav-right"><ul class="nav-menu "><li><a href="#inicio" class="nav-link active">Inicio</a></li><li><a href="#sobre-mi" class="nav-link ">Sobre Mí</a></li><li><a href="#habilidades" class="nav-link ">Habilidades</a></li><li><a href="#proyectos" class="nav-link ">Proyectos</a></li><li><a href="#formacion" class="nav-link ">Formación</a></li><li><a href="#contacto" class="nav-link ">Contacto</a></li></ul><button class="theme-toggle-btn" aria-label="Cambiar tema oscuro/claro"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg></button><button class="menu-toggle" aria-label="Abrir menú"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div></div></nav><main><section id="inicio" class="section hero-section"><div class="container"><div class="hero-grid fade-in-up"><div class="hero-content"><h1 class="hero-name-seyi"><span class="line-1" style="transform: translateX(0px);">TOLEDO</span><span class="line-2" style="transform: translateX(0px);">GENARO</span></h1><p class="hero-subtitle-credentials">Técnico en Informática &amp; Estudiante de Ingeniería en Sistemas de Información (UTN)</p><div class="hero-buttons"><a href="#proyectos" class="btn btn-primary">Ver Proyectos <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="../resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ver CV Completo <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></a></div></div><div class="hero-image-container"><div class="hero-image-wrapper"><div class="hero-image-grid-bg"></div><div class="corner-mark top-left"></div><div class="corner-mark top-right"></div><div class="corner-mark bottom-left"></div><div class="corner-mark bottom-right"></div><div class="hero-img-overlay"></div><img alt="Genaro Toledo" class="hero-img" src="/src/assets/perfil.jpg"></div></div></div></div></section><section id="sobre-mi" class="section bg-secondary" style="background-color: var(--bg-secondary); transition: background-color var(--transition-speed);"><div class="container"><div class="section-header-animated"><span class="section-subtitle">Quién Soy</span><h2 class="section-main-title-animated"><span class="line-1">SOBRE</span><span class="line-2">MÍ</span></h2></div><div class="about-grid"><div class="about-details"><h3 style="font-size: 1.5rem; margin-bottom: 16px;">Apasionado por transformar requerimientos complejos en aplicaciones funcionales</h3><p class="about-text">Como estudiante de 4° año de <strong>Ingeniería en Sistemas de Información</strong> en la Universidad Tecnológica Nacional, combino el rigor metodológico de la ingeniería con el desarrollo práctico de software.</p><p class="about-text">Mi enfoque está centrado en el ecosistema <strong>Microsoft (.NET)</strong> para el backend y <strong>React</strong> para el frontend, aplicando herramientas de arquitectura limpia, patrones de diseño y modelado de datos para crear soluciones de software estructuradas, eficientes y fáciles de mantener.</p><p class="about-text">Disfruto participar en todas las etapas del ciclo de vida del desarrollo: desde la especificación y modelado de diagramas UML, pasando por el diseño relacional de bases de datos, hasta la implementación del código y su posterior validación técnica.</p></div><div class="about-cards"><div class="about-card"><div class="about-card-val"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true" style="margin: 0px auto 8px; color: var(--accent-yellow);"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"></path></svg></div><div class="about-card-val" style="font-size: 1.4rem;">4° Año</div><div class="about-card-lbl">UTN - Ingeniería</div></div><div class="about-card"><div class="about-card-val"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml" aria-hidden="true" style="margin: 0px auto 8px; color: var(--accent-yellow);"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg></div><div class="about-card-val" style="font-size: 1.4rem;">Full Stack</div><div class="about-card-lbl">.NET &amp; React</div></div><div class="about-card"><div class="about-card-val"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database" aria-hidden="true" style="margin: 0px auto 8px; color: var(--accent-yellow);"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg></div><div class="about-card-val" style="font-size: 1.4rem;">SQL Server</div><div class="about-card-lbl">Modelado BD / UML</div></div><div class="about-card"><div class="about-card-val"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true" style="margin: 0px auto 8px; color: var(--accent-yellow);"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg></div><div class="about-card-val" style="font-size: 1.4rem;">Metódico</div><div class="about-card-lbl">Scrum &amp; Clean Code</div></div></div></div></div></section><section id="habilidades" class="section"><div class="container"><div class="section-header-animated"><span class="section-subtitle">Lo que sé hacer</span><h2 class="section-main-title-animated"><span class="line-1">HABILIDADES</span><span class="line-2">TÉCNICAS</span></h2></div><div class="skills-grid"><div class="skills-card"><div class="skills-card-header"><span class="skills-card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panels-top-left" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M9 21V9"></path></svg></span><h3 class="skills-card-title">Frameworks &amp; Herramientas</h3></div><div class="skills-tags-container"><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">ASP.NET Core</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">EF Core</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">RESTful APIs</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">React</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">React Native</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">HTML5 &amp; CSS3</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">SQL Server</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">MySQL</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Git / GitHub</span></div></div></div><div class="skills-card"><div class="skills-card-header"><span class="skills-card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal" aria-hidden="true"><path d="M12 19h8"></path><path d="m4 17 6-6-6-6"></path></svg></span><h3 class="skills-card-title">Lenguajes de Programación</h3></div><div class="skills-tags-container"><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">C# (.NET)</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Java</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">JavaScript (ES6+)</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">C++</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">SQL / T-SQL</span></div></div></div><div class="skills-card"><div class="skills-card-header"><span class="skills-card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu" aria-hidden="true"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg></span><h3 class="skills-card-title">Análisis &amp; Diseño de Software</h3></div><div class="skills-tags-container"><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Modelado UML</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Diseño Arquitectónico</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Patrones de Diseño</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Metodología Scrum</span></div><div class="skill-badge"><span class="skill-badge-dot"></span><span class="skill-badge-text">Modelo Relacional &amp; ER</span></div></div></div></div></div></section><section id="proyectos" class="section bg-secondary" style="background-color: var(--bg-secondary); transition: background-color var(--transition-speed);"><div class="container"><div class="section-header-animated"><span class="section-subtitle">Mis Trabajos</span><h2 class="section-main-title-animated"><span class="line-1">PROYECTOS</span><span class="line-2">SELECCIONADOS</span></h2></div><div class="projects-filter"><button class="filter-btn active">Todos</button><button class="filter-btn ">Web</button><button class="filter-btn ">Mobile</button><button class="filter-btn ">Gestión</button></div><div class="projects-grid"><div class="project-card"><div class="project-card-image"><div class="window-dots"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span></div><div class="project-display-inner"><div class="display-glow"></div><div class="display-grid-pattern"></div><div class="project-display-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg></div><span class="project-display-type">Mobile</span></div></div><div class="project-card-content"><span class="timeline-date" style="align-self: flex-start; margin: 0px; font-size: 0.75rem;">Proyecto Personal</span><h3 class="project-card-title">Arreglos Ya</h3><p class="project-card-desc">Aplicación móvil multiusuario (cliente / proveedor) diseñada para la gestión integral de solicitudes de servicios técnicos, reparaciones y arreglos a domicilio.</p><div class="project-card-tags"><span class="project-card-tag">React Native</span><span class="project-card-tag">.NET Core</span><span class="project-card-tag">EF Core</span><span class="project-card-tag">SQL Server</span><span class="project-card-tag">RESTful API</span></div><div class="project-card-actions"><a href="https://github.com/togenaro" target="_blank" rel="noopener noreferrer" class="project-link"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> Código</a><button class="project-link" style="background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; padding: 0px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Detalles</button></div></div></div><div class="project-card"><div class="project-card-image"><div class="window-dots"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span></div><div class="project-display-inner"><div class="display-glow"></div><div class="display-grid-pattern"></div><div class="project-display-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart" aria-hidden="true"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg></div><span class="project-display-type">Web / Fullstack</span></div></div><div class="project-card-content"><span class="timeline-date" style="align-self: flex-start; margin: 0px; font-size: 0.75rem;">Desarrollo de Software, UTN</span><h3 class="project-card-title">Plataforma E-commerce</h3><p class="project-card-desc">Plataforma web de comercio electrónico completa con gestión de carrito, procesamiento y seguimiento de órdenes, validación de stock en tiempo real y panel de administración.</p><div class="project-card-tags"><span class="project-card-tag">React</span><span class="project-card-tag">.NET Core</span><span class="project-card-tag">EF Core</span><span class="project-card-tag">SQL Server</span><span class="project-card-tag">CSS3</span></div><div class="project-card-actions"><a href="https://github.com/togenaro" target="_blank" rel="noopener noreferrer" class="project-link"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg> Código</a><button class="project-link" style="background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; padding: 0px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Detalles</button></div></div></div><div class="project-card"><div class="project-card-image"><div class="window-dots"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span></div><div class="project-display-inner"><div class="display-glow"></div><div class="display-grid-pattern"></div><div class="project-display-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg></div><span class="project-display-type">Gestión / Análisis</span></div></div><div class="project-card-content"><span class="timeline-date" style="align-self: flex-start; margin: 0px; font-size: 0.75rem;">Economía, UTN</span><h3 class="project-card-title">Evaluación de Proyecto de Inversión</h3><p class="project-card-desc">Análisis técnico y financiero de viabilidad económica para el lanzamiento de un emprendimiento gastronómico. Incluye estudio de oferta/demanda y proyección de flujo de fondos.</p><div class="project-card-tags"><span class="project-card-tag">Análisis de Mercado</span><span class="project-card-tag">Flujo de Fondo</span><span class="project-card-tag">Rentabilidad (VAN/TIR)</span></div><div class="project-card-actions"><button class="project-link" style="background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; padding: 0px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg> Detalles</button></div></div></div></div></div></section><section id="formacion" class="section"><div class="container"><div class="section-header-animated"><span class="section-subtitle">Mi Trayectoria</span><h2 class="section-main-title-animated"><span class="line-1">FORMACIÓN</span><span class="line-2">ACADÉMICA</span></h2></div><div class="timeline-container"><div class="timeline-track-line"></div><div class="timeline-card"><div class="timeline-dot-marker"><span class="dot-pulse"></span></div><span class="timeline-date">2023 - Presente (4° Año)</span><h3 class="timeline-card-title">Ingeniería en Sistemas de Información</h3><div class="timeline-institution">Universidad Tecnológica Nacional (FRT)</div><p style="margin-top: 12px; font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6;">Formación integral enfocada en el ciclo completo de ingeniería de software: análisis de sistemas, diseño arquitectónico, bases de datos complejas, metodologías ágiles y gestión de proyectos tecnológicos de gran envergadura.</p></div><div class="timeline-card"><div class="timeline-dot-marker"><span class="dot-pulse"></span></div><span class="timeline-date">Graduado con Honores</span><h3 class="timeline-card-title">Técnico en Informática Personal y Profesional</h3><div class="timeline-institution">Escuela Técnica N°5</div><p style="margin-top: 12px; font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6;">Estudios técnicos de base orientados a la programación estructurada, administración de bases de datos relacionales, redes e infraestructura informática.</p></div><div class="timeline-card"><div class="timeline-dot-marker"><span class="dot-pulse"></span></div><span class="timeline-date">Certificado de Finalización</span><h3 class="timeline-card-title">Fundamentos de Programación</h3><div class="timeline-institution">Argentina Programa (CESSI)</div><p style="margin-top: 12px; font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6;">Programa intensivo de formación en lógica algorítmica, paradigmas de programación, desarrollo web interactivo y bases del diseño de software.</p></div></div></div></section><section id="contacto" class="section"><div class="container"><div class="section-header-animated"><span class="section-subtitle">Hablemos</span><h2 class="section-main-title-animated"><span class="line-1">CONTACTAR</span><span class="line-2">AHORA</span></h2></div><div class="contact-grid"><div class="contact-info-cards"><div class="contact-info-card"><div class="contact-info-icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg></div><div class="contact-info-body"><span class="contact-info-title">Teléfono</span><span class="contact-info-val">+54 9 381 3326697</span></div></div><div class="contact-info-card"><div class="contact-info-icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></div><div class="contact-info-body"><span class="contact-info-title">Email</span><span class="contact-info-val">genarotoledon7@gmail.com</span></div></div><div class="contact-info-card"><div class="contact-info-icon-wrapper"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg></div><div class="contact-info-body"><span class="contact-info-title">Ubicación</span><span class="contact-info-val">Tucumán, Argentina</span></div></div></div><div class="contact-form-container"><form class="contact-form"><div class="form-group-row"><div class="form-group"><label for="name" class="form-label">Nombre *</label><div class="form-input-wrapper"><input id="name" class="form-input" placeholder="Tu nombre" required="" type="text" value="" name="name"><span class="form-input-focus-line"></span></div></div><div class="form-group"><label for="email" class="form-label">Email *</label><div class="form-input-wrapper"><input id="email" class="form-input" placeholder="correo@ejemplo.com" required="" type="email" value="" name="email"><span class="form-input-focus-line"></span></div></div></div><div class="form-group"><label for="subject" class="form-label">Asunto</label><div class="form-input-wrapper"><input id="subject" class="form-input" placeholder="Motivo del contacto" type="text" value="" name="subject"><span class="form-input-focus-line"></span></div></div><div class="form-group"><label for="message" class="form-label">Mensaje *</label><div class="form-input-wrapper"><textarea id="message" name="message" class="form-textarea" placeholder="Escribe tu mensaje aquí..." required=""></textarea><span class="form-input-focus-line"></span></div></div><button type="submit" class="btn btn-primary submit-btn " style="align-self: flex-start;">Enviar Mensaje <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg></button></form></div></div></div></section></main><footer class="footer"><div class="container footer-content"><div class="footer-socials"><a href="https://linkedin.com/in/togenaro" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a><a href="https://github.com/togenaro" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="mailto:genarotoledon7@gmail.com" class="footer-social-link" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></a></div><p class="footer-text">© 2026 Genaro Toledo. Todos los derechos reservados.</p></div></footer></div>
+    <script type="module" src="/src/main.jsx"></script>
+  
+
+</body></html>
